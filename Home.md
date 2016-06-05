@@ -1,0 +1,1 @@
+# Click [here](https://github.com/VIPnytt/RobotsTxtParser/tree/master/docs) to visit our Wiki and Documentation
